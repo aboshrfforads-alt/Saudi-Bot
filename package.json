@@ -1,0 +1,63 @@
+{
+  "name": "saudi-bot",
+  "version": "1.0.4",
+  "description": "Saudi-Bot - a full-featured Discord bot with a responsive web dashboard, moderation, leveling, tickets, temp voice channels and protection systems.",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discord.js",
+    "moderation",
+    "leveling",
+    "tickets",
+    "dashboard"
+  ],
+  "author": "EnzoCord",
+  "license": "ISC",
+  "type": "commonjs",
+  "allowScripts": {
+    "better-sqlite3": true,
+    "canvas": true
+  },
+  "dependencies": {
+    "@discordjs/builders": "^1.14.1",
+    "@discordjs/rest": "^2.6.1",
+    "@napi-rs/canvas": "^1.0.2",
+    "@tabler/icons": "^3.44.0",
+    "adm-zip": "^0.5.18",
+    "archiver": "^8.0.0",
+    "better-sqlite3": "^12.11.1",
+    "canvas": "^3.2.3",
+    "colors": "^1.4.0",
+    "discord-html-transcripts": "^3.2.0",
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^7.0.1",
+    "express-session": "^1.19.0",
+    "ioredis": "^5.3.2",
+    "joi": "^17.1.0",
+    "lavalink-client": "^2.10.3",
+    "node-cache": "^5.1.2",
+    "passport": "^0.7.0",
+    "passport-discord": "^0.1.4",
+    "pretty-ms": "^9.3.0",
+    "rate-limit-redis": "^4.3.1",
+    "redis": "^4.6.0",
+    "rss-parser": "^3.13.0",
+    "sharp": "^0.35.3",
+    "strip-comments": "^2.0.1",
+    "winston": "^3.10.0",
+    "youtube-sr": "^4.3.12",
+    "yt-search": "^2.13.1"
+  }
+}
